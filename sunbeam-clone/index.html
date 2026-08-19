@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bagels, Coffee &amp; Lunch in Bryan, TX | Sunbeam Bagels</title>
+<meta name="description" content="Sunbeam Bagels in Bryan, TX — fresh-baked bagels, great coffee, and lunch sandwiches served in a warm, light-filled space.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Mono:wght@400;700&family=Archivo+Narrow:wght@500;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Announcement bar -->
+  <div class="announcement-bar">
+    <span>Come On In: 7am - 3pm</span>
+    <span class="announcement-spacer"></span>
+    <span>Breakfast &amp; Lunch served all day</span>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#top" class="brand">
+        <img src="assets/logo.png" alt="Sunbeam Bagel &amp; Coffee Co. Logo" class="brand-logo">
+        <span class="brand-text">Start Your Day Right in Bryan, Tx</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#catering" class="nav-link">Catering</a>
+        <a href="#coffee" class="nav-link">Coffee</a>
+        <a href="#menu" class="nav-link js-menu-open">Menu</a>
+        <a href="#giftcards" class="nav-link">Giftcards</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="#careers" class="nav-link">Careers</a>
+        <a href="https://www.toasttab.com/local/order/sunbeambagels-315-s-main-st" target="_blank" rel="noopener" class="btn btn-order gradient-btn">Menu/Order</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
+        <span class="nav-toggle-label">Menu</span>
+        <span class="nav-toggle-icon" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <video class="hero-video" autoplay muted loop playsinline poster="assets/hero-poster.jpg">
+        <source src="assets/hero-video.mp4" type="video/mp4">
+      </video>
+      <div class="hero-overlay"></div>
+
+      <div class="hero-topline">
+        <img src="assets/sunrise.svg" alt="" class="hero-sunrise">
+        <div class="hero-topline-text">
+          <span>Drop a Bagel. Or 20</span>
+          <span>Listen for Mmms</span>
+        </div>
+      </div>
+
+      <div class="hero-center">
+        <h1 class="hero-title">Start Your Day Right in Bryan, Tx</h1>
+        <p class="hero-sub">Coffee. Breakfast. Lunch.</p>
+      </div>
+
+      <div class="hero-bottomline">
+        <span class="hero-dashes"></span>
+        <span class="hero-hours">Come On In: 7am - 3pm</span>
+        <span class="hero-dashes"></span>
+      </div>
+    </section>
+
+    <!-- Rotating food carousel -->
+    <section class="rotating-section">
+      <p class="script-accent">Baked &amp; Brewed Fresh Daily</p>
+      <div class="rotating-headlines">
+        <h2 class="rotating-headline active" data-headline="0">Bagel. Sausage.<br>Cheese. Egg.</h2>
+        <h2 class="rotating-headline" data-headline="1">Espresso. Milk.<br>Cinnamon. Maple.</h2>
+        <h2 class="rotating-headline" data-headline="2">Hummus. Peppers.<br>Tomato. Spring Mix.</h2>
+        <h2 class="rotating-headline" data-headline="3">Sesame. Poppy.<br>Garlic. Onion</h2>
+      </div>
+
+      <div class="food-stage">
+        <div class="food-carousel" id="foodCarousel">
+          <img src="assets/breakfast.gif" alt="Breakfast bagel" class="food-img food-a">
+          <img src="assets/coffee-cutout.webp" alt="Coffee cup" class="food-img food-b">
+          <img src="assets/bagel-sandwich.webp" alt="Bagel sandwich" class="food-img food-c">
+          <img src="assets/everything-bagel.webp" alt="Everything bagel" class="food-img food-d">
+        </div>
+      </div>
+    </section>
+
+    <!-- Features: More Than a Morning Spot -->
+    <section class="features" id="coffee">
+      <div class="features-inner">
+        <h2 class="section-title">More Than a Morning Spot</h2>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-media">
+              <img src="assets/feature-breakfast.webp" alt="Breakfast &amp; bagels" class="feature-img">
+            </div>
+            <h3 class="feature-name">Breakfast &amp; Bagels</h3>
+            <p class="feature-text">Fresh-baked, scratch-made, and ready before you've even had your coffee. Pair one with a cream cheese, stack it with eggs and avocado, or keep it simple. No judgment.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-media">
+              <img src="assets/feature-coffee.webp" alt="Coffee" class="feature-img">
+            </div>
+            <h3 class="feature-name">Coffee</h3>
+            <p class="feature-text">Coffee beans from the best local brands. Whether it's a straight shot of espresso or something with lavender and oat milk, we help put the &ldquo;mmm&rdquo; in your morning ritual.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-media">
+              <img src="assets/feature-lunch.webp" alt="Lunch sandwiches" class="feature-img">
+            </div>
+            <h3 class="feature-name">Lunch</h3>
+            <p class="feature-text">Not just a bagel shop. We've got handcrafted sandwiches worth taking your lunch break for. Seriously.</p>
+          </article>
+        </div>
+
+        <!-- Catering banner -->
+        <div class="catering-banner" id="catering">
+          <div class="catering-content">
+            <h3 class="catering-title">Catering for All!</h3>
+            <p class="catering-text">Bringing Sunbeam to your next event is easier than you think. We'll take care of the coffee; you take the credit.</p>
+            <a href="#contact" class="btn btn-ghost">Learn More</a>
+          </div>
+          <img src="assets/catering.webp" alt="" class="catering-graphic">
+        </div>
+      </div>
+    </section>
+
+    <!-- Gift cards -->
+    <section class="giftcards" id="giftcards">
+      <div class="giftcards-inner">
+        <div class="giftcards-copy">
+          <h2 class="section-title">Give the Gift of Bagels.</h2>
+          <p class="giftcards-text">Gift cards available in-store and online. Honestly, it is the best gift for any occasion.</p>
+          <a href="#contact" class="btn gradient-btn">Buy a Giftcard</a>
+        </div>
+        <div class="giftcards-visual">
+          <img src="assets/giftcards.webp" alt="Sunbeam gift card" class="giftcards-img">
+          <img src="assets/giftcard-hero.webp" alt="" class="giftcards-img giftcards-img-back">
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+      <p class="script-accent script-accent-black">A Little About Us</p>
+      <h2 class="section-title section-title-black">Sunbeam started with one guy, one vision, and a deep love of a good bagel. Here's how we got here.</h2>
+      <a href="#contact" class="btn btn-outline-black">Read our Story</a>
+      <div class="about-visual">
+        <img src="assets/about-hero.webp" alt="Inside Sunbeam Bagels" class="about-img about-img-main">
+        <img src="assets/about-bagel-stack.webp" alt="Stack of bagels" class="about-img about-img-1">
+        <img src="assets/about-interior.webp" alt="Sunbeam interior" class="about-img about-img-2">
+      </div>
+    </section>
+
+    <!-- Gallery collage -->
+    <section class="gallery" id="gallery">
+      <div class="gallery-head">
+        <p class="gallery-title">FOLLOW US <a href="https://www.instagram.com/sunbeambagels" target="_blank" rel="noopener" class="gallery-ig">@SUNBEAMBAGELS</a></p>
+        <div class="gallery-line"></div>
+      </div>
+      <div class="collage">
+        <div class="collage-item c-1"><img src="assets/gallery-1.webp" alt="Sunbeam gallery photo"></div>
+        <div class="collage-item c-2"><img src="assets/gallery-2.webp" alt="Sunbeam gallery photo"></div>
+        <div class="collage-item c-3"><img src="assets/gallery-3.webp" alt="Sunbeam gallery photo"></div>
+        <div class="collage-item c-4"><img src="assets/gallery-4.webp" alt="Sunbeam gallery photo"></div>
+        <div class="collage-item c-5"><img src="assets/gallery-5.webp" alt="Sunbeam gallery photo"></div>
+        <div class="collage-item c-6"><img src="assets/gallery-6.webp" alt="Sunbeam gallery photo"></div>
+        <div class="collage-item c-7"><img src="assets/gallery-7.webp" alt="Sunbeam gallery photo"></div>
+        <div class="collage-item c-8"><img src="assets/gallery-8.webp" alt="Sunbeam gallery photo"></div>
+        <div class="collage-item c-9"><img src="assets/gallery-9.webp" alt="Sunbeam gallery photo"></div>
+        <div class="collage-item c-10"><img src="assets/gallery-10.webp" alt="Sunbeam gallery photo"></div>
+        <div class="collage-item c-11"><img src="assets/gallery-11.webp" alt="Sunbeam gallery photo"></div>
+        <div class="collage-item c-12"><img src="assets/graphic-oranges.webp" alt="Graphic of oranges"></div>
+        <div class="collage-item c-13 collage-video">
+          <video autoplay muted loop playsinline src="assets/gallery-video-1.mp4"></video>
+        </div>
+        <div class="collage-item c-14"><img src="assets/instagram-icon.webp" alt="Instagram icon"></div>
+        <div class="collage-item c-15"><img src="assets/latte-art.svg" alt="Latte art"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="contact">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo.png" alt="Sunbeam Bagels" class="footer-logo">
+        <p class="footer-tagline">Sunbeam<sup>TM</sup></p>
+        <div class="footer-social">
+          <a href="https://www.facebook.com/sunbeambagels" target="_blank" rel="noopener" class="social-circle" aria-label="Facebook">
+            <img src="assets/facebook.svg" alt="">
+          </a>
+          <a href="https://www.instagram.com/sunbeambagels" target="_blank" rel="noopener" class="social-circle" aria-label="Instagram">
+            <img src="assets/instagram.svg" alt="">
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">DIRECTIONS</h4>
+        <p class="footer-text">315 South Main Street,<br>Bryan, Texas 77803</p>
+        <a href="tel:+19792314290" class="footer-link">(979) 231-4290</a>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">HOURS</h4>
+        <p class="footer-text">Breakfast/Lunch<br>7am - 3pm</p>
+        <p class="footer-text">Open 7 days a week</p>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">FOLLOW US</h4>
+        <div class="footer-follow-links">
+          <a href="https://www.instagram.com/sunbeambagels" target="_blank" rel="noopener" class="footer-link">Instagram</a>
+          <a href="https://www.facebook.com/sunbeambagels" target="_blank" rel="noopener" class="footer-link">Facebook</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-nav">
+        <a href="#about" class="footer-bottom-link">About</a>
+        <a href="#catering" class="footer-bottom-link">Catering</a>
+        <a href="#coffee" class="footer-bottom-link">Coffee</a>
+        <a href="#menu" class="footer-bottom-link js-menu-open">Menu</a>
+        <a href="#giftcards" class="footer-bottom-link">Giftcards</a>
+        <a href="#contact" class="footer-bottom-link">Contact</a>
+        <a href="#careers" class="footer-bottom-link">Careers</a>
+      </div>
+      <p class="footer-copy">Sunbeam Bagels &copy;2026 &middot; <a href="#" class="footer-copy-link">Privacy Policy</a> &middot; Site by Drift</p>
+    </div>
+  </footer>
+
+  <!-- Menu modal -->
+  <div class="menu-overlay" id="menuOverlay" aria-hidden="true">
+    <div class="menu-modal" role="dialog" aria-modal="true" aria-labelledby="menuTitle">
+      <button class="menu-close" id="menuClose" aria-label="Close menu">&times;</button>
+      <h2 class="menu-title" id="menuTitle">Our Menu</h2>
+      <p class="menu-note">Fresh-baked daily. Order ahead for pickup.</p>
+
+      <div class="menu-grid">
+        <div class="menu-cat">
+          <h3 class="menu-cat-title">Bagels</h3>
+          <ul class="menu-list">
+            <li><span>Everything Bagel</span><span class="menu-price">$2.25</span></li>
+            <li><span>Sesame</span><span class="menu-price">$2.25</span></li>
+            <li><span>Poppy</span><span class="menu-price">$2.25</span></li>
+            <li><span>Garlic Onion</span><span class="menu-price">$2.25</span></li>
+            <li><span>Cinnamon Sugar</span><span class="menu-price">$2.50</span></li>
+          </ul>
+        </div>
+
+        <div class="menu-cat">
+          <h3 class="menu-cat-title">Coffee</h3>
+          <ul class="menu-list">
+            <li><span>Espresso</span><span class="menu-price">$3.00</span></li>
+            <li><span>Latte</span><span class="menu-price">$4.75</span></li>
+            <li><span>Moonbeam Latte</span><span class="menu-price">$5.50</span></li>
+            <li><span>Cold Brew</span><span class="menu-price">$4.50</span></li>
+            <li><span>Seasonal Special</span><span class="menu-price">$5.25</span></li>
+          </ul>
+        </div>
+
+        <div class="menu-cat">
+          <h3 class="menu-cat-title">Lunch</h3>
+          <ul class="menu-list">
+            <li><span>Bagel Sandwich</span><span class="menu-price">$8.50</span></li>
+            <li><span>Hummus Veggie Stack</span><span class="menu-price">$8.75</span></li>
+            <li><span>Turkey Avocado</span><span class="menu-price">$9.25</span></li>
+            <li><span>Caprese Melt</span><span class="menu-price">$8.95</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <a href="https://www.toasttab.com/local/order/sunbeambagels-315-s-main-st" target="_blank" rel="noopener" class="btn gradient-btn menu-order-btn">Order Online</a>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
